@@ -12,6 +12,11 @@ import { Newsletter } from './Newsletter';
 import { Menu } from './Menu';
 import { Counter } from './Counter';
 import { LoginCard } from './LoginCard';
+import { UserProfile } from './UserProfile';
+import { TodoList } from './TodoList';
+import { ShoppingCart } from './ShoppingCart';
+import { CounterWithReducer } from './CounterWithReducer';
+import { ShopppingCartWithReducer } from './ShoppingCartWithReducer';
   
 function App() {
 
@@ -20,6 +25,12 @@ function App() {
   return (
     <>
      <div>
+
+      <ShopppingCartWithReducer />
+      <CounterWithReducer />
+      <ShoppingCart />
+      <TodoList />
+      <UserProfile />
       <LoginCard />
       <Counter />
       <Menu />
